@@ -63,8 +63,6 @@
 
 ### 🚀 Featured Projects
 
-> Replace links as you build new projects.
-
 | Project | What it is | Tech |
 |--------|------------|------|
 | **[Developer Portfolio](https://ujjwalbhatiaa.github.io/Ujjwalbhatia/)** | My animated portfolio site with an in-browser "ask my resume" AI assistant | HTML · CSS · JS |

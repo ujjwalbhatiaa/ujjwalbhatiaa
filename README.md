@@ -10,6 +10,9 @@
   <a href="https://ujjwalbhatiaa.github.io/Ujjwalbhatia/">
     <img src="https://img.shields.io/badge/Portfolio-05060c?style=for-the-badge&logo=vercel&logoColor=00e5ff" alt="Portfolio"/>
   </a>
+  <a href="https://ujjwalbhatiaa.github.io/Ujjwalbhatia/Ujjwal_Bhatia_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-05060c?style=for-the-badge&logo=adobeacrobatreader&logoColor=ff0000" alt="Resume"/>
+  </a>
 </p>
 
 <p align="center">
